@@ -1,0 +1,3 @@
+- Latest day revenue was $0 across 2 sessions with 0.00% conversion.
+- Email is the top revenue channel, contributing 35.0% of total revenue.
+- Only 19.1% of users reached purchase, which highlights checkout and cart-drop optimization potential.

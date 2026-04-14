@@ -1,0 +1,8 @@
+.pytest_cache/
+.streamlit/
+__pycache__/
+*.pyc
+.venv/
+data/raw/*.csv
+data/processed/*.parquet
+data/warehouse/*.parquet

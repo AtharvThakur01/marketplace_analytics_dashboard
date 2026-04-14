@@ -1,0 +1,7 @@
+event_id,event_date,user_id,seller_id,product_id,session_id,channel,device_type,category,event_type,unit_price,quantity,revenue,is_refund
+EVT-0000001,2026-01-01,1201,210,10011,SES-000001,Organic,mobile,Electronics,view,120.00,0,0.00,0
+EVT-0000002,2026-01-01,1201,210,10011,SES-000001,Organic,mobile,Electronics,add_to_cart,120.00,0,0.00,0
+EVT-0000003,2026-01-01,1201,210,10011,SES-000001,Organic,mobile,Electronics,purchase,120.00,1,120.00,0
+EVT-0000004,2026-01-02,1302,225,10089,SES-000002,Paid Search,desktop,Fashion,view,75.00,0,0.00,0
+EVT-0000005,2026-01-02,1302,225,10089,SES-000002,Paid Search,desktop,Fashion,purchase,75.00,2,150.00,1
+EVT-0000006,2026-01-03,1403,232,10110,SES-000003,Email,mobile,Beauty,view,45.00,0,0.00,0
