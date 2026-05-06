@@ -1,0 +1,137 @@
+event_ts,area,line_id,equipment_id,equipment_type,fault_code,alert_level,downtime_min,response_time_min,maintenance_action
+2026-05-06 21:11:00,Packing,MAG-L3,EQ-PA-005,Sorter,Jam,medium,8.6,8.4,Sensor Clean
+2026-05-06 18:43:00,Inbound,MAG-L1,EQ-IN-015,Sorter,Jam,medium,7.2,8.6,Reset
+2026-05-06 16:34:00,Picking,MAG-L1,EQ-PI-006,Conveyor,Sensor Drift,critical,3.1,36.7,Clear Jam
+2026-05-06 11:34:00,Packing,MAG-L4,EQ-PA-011,Conveyor,Jam,critical,26.3,23.7,Reset
+2026-05-06 04:38:00,Picking,MAG-L1,EQ-PI-012,Scanner,Jam,medium,7.7,6.1,Reset
+2026-05-06 01:54:00,Packing,MAG-L5,EQ-PA-013,Sorter,Belt Slip,medium,4.8,13.6,Escalate
+2026-05-05 23:41:00,Picking,MAG-L5,EQ-PI-011,Scanner,Jam,medium,4.5,2.9,Reset
+2026-05-05 19:24:00,Picking,MAG-L1,EQ-PI-020,Scanner,Jam,critical,64.8,16.8,Reset
+2026-05-05 16:02:00,Kitting,MAG-L6,EQ-KI-016,Labeler,Sensor Drift,medium,9.3,5.7,Sensor Clean
+2026-05-05 05:01:00,Packing,MAG-L4,EQ-PA-011,Labeler,Sensor Drift,medium,3.6,8.1,Sensor Clean
+2026-05-05 03:23:00,Dispatch,MAG-L5,EQ-DI-005,Conveyor,Motor Heat,critical,82.1,2.7,Belt Tension
+2026-05-05 02:30:00,Packing,MAG-L5,EQ-PA-004,Scanner,Scanner Miss,medium,3.8,13.3,Escalate
+2026-05-04 23:46:00,Dispatch,MAG-L5,EQ-DI-004,Conveyor,Jam,medium,11.1,14.7,Belt Tension
+2026-05-04 17:51:00,Picking,MAG-L2,EQ-PI-019,Scanner,Belt Slip,high,14.0,10.9,Reset
+2026-05-04 12:42:00,Packing,MAG-L1,EQ-PA-003,Conveyor,Scanner Miss,high,23.9,22.8,Belt Tension
+2026-05-04 11:31:00,Packing,MAG-L2,EQ-PA-022,Lift Gate,Belt Slip,medium,10.0,15.6,Escalate
+2026-05-04 03:58:00,Inbound,MAG-L4,EQ-IN-018,Scanner,Belt Slip,medium,3.4,13.9,Clear Jam
+2026-05-04 00:26:00,Inbound,MAG-L4,EQ-IN-010,Scanner,Jam,medium,4.6,6.7,Reset
+2026-05-03 22:37:00,Packing,MAG-L5,EQ-PA-005,Conveyor,Jam,high,38.2,4.8,Reset
+2026-05-03 17:22:00,Unknown,MAG-L4,EQ-PA-014,Scanner,Motor Heat,critical,10.4,32.6,Clear Jam
+2026-05-03 15:16:00,Kitting,MAG-L1,EQ-KI-003,Lift Gate,Jam,critical,53.9,22.6,Sensor Clean
+2026-05-02 18:11:00,Packing,MAG-L6,EQ-PA-021,Conveyor,Motor Heat,medium,9.6,10.7,Clear Jam
+2026-05-02 15:39:00,Inbound,MAG-L2,EQ-IN-020,Labeler,Belt Slip,high,44.5,4.7,Belt Tension
+2026-05-02 05:22:00,Kitting,MAG-L6,EQ-KI-013,Conveyor,Jam,medium,8.4,7.4,Reset
+2026-05-01 23:34:00,Kitting,MAG-L3,EQ-KI-015,Conveyor,Jam,medium,7.9,11.0,Reset
+2026-05-01 23:31:00,Packing,MAG-L5,EQ-PA-010,Labeler,Jam,high,27.8,11.9,Belt Tension
+2026-05-01 22:24:00,Packing,MAG-L2,EQ-PA-004,Scanner,Scanner Miss,critical,55.1,16.9,Escalate
+2026-05-01 10:05:00,Picking,MAG-L4,EQ-PI-016,Lift Gate,Jam,medium,10.8,12.6,Clear Jam
+2026-05-01 05:56:00,Packing,MAG-L2,EQ-PA-013,Sorter,Jam,critical,36.8,11.2,Belt Tension
+2026-05-01 05:28:00,Dispatch,MAG-L5,EQ-DI-005,Conveyor,Jam,medium,5.4,14.7,Clear Jam
+2026-05-01 03:25:00,Dispatch,MAG-L1,EQ-DI-004,Sorter,Motor Heat,medium,5.3,8.2,Clear Jam
+2026-04-30 21:43:00,Unknown,MAG-L6,EQ-KI-018,Conveyor,Scanner Miss,critical,8.9,36.3,Reset
+2026-04-30 20:20:00,Picking,MAG-L1,EQ-PI-008,Conveyor,Jam,critical,36.7,23.7,Reset
+2026-04-30 13:57:00,Inbound,MAG-L4,EQ-IN-022,Conveyor,Jam,medium,7.3,13.7,Clear Jam
+2026-04-30 00:50:00,Inbound,MAG-L3,EQ-IN-016,Conveyor,Scanner Miss,medium,2.3,8.0,Clear Jam
+2026-04-29 22:47:00,Kitting,MAG-L6,EQ-KI-021,Conveyor,Jam,medium,4.7,14.0,Belt Tension
+2026-04-29 20:01:00,Inbound,MAG-L1,EQ-IN-015,Conveyor,Jam,critical,27.7,10.6,Clear Jam
+2026-04-29 17:23:00,Kitting,MAG-L3,EQ-KI-018,Labeler,Jam,medium,8.8,7.4,Belt Tension
+2026-04-29 11:09:00,Packing,MAG-L4,EQ-PA-009,Scanner,Belt Slip,critical,17.6,25.6,Sensor Clean
+2026-04-29 08:13:00,Kitting,MAG-L5,EQ-KI-002,Conveyor,Sensor Drift,critical,28.8,5.2,Clear Jam
+2026-04-29 04:04:00,Picking,MAG-L2,EQ-PI-006,Conveyor,Belt Slip,medium,7.4,12.0,Escalate
+2026-04-28 16:47:00,Dispatch,MAG-L6,EQ-DI-014,Sorter,Belt Slip,medium,10.5,15.3,Clear Jam
+2026-04-28 00:11:00,Kitting,MAG-L5,EQ-KI-006,Scanner,Jam,medium,7.9,12.8,Clear Jam
+2026-04-27 23:47:00,Inbound,MAG-L5,EQ-IN-016,Conveyor,Belt Slip,critical,34.8,22.4,Clear Jam
+2026-04-27 22:06:00,Inbound,MAG-L6,EQ-IN-011,Lift Gate,Belt Slip,medium,3.4,5.4,Sensor Clean
+2026-04-27 11:47:00,Inbound,MAG-L3,EQ-IN-011,Lift Gate,Jam,critical,60.8,13.9,Clear Jam
+2026-04-27 07:54:00,Packing,MAG-L3,EQ-PA-023,Sorter,Jam,medium,7.7,15.5,Belt Tension
+2026-04-27 01:15:00,Picking,MAG-L4,EQ-PI-008,Conveyor,Sensor Drift,critical,55.7,13.2,Escalate
+2026-04-26 23:30:00,Inbound,MAG-L5,EQ-IN-023,Lift Gate,Belt Slip,high,24.7,5.2,Belt Tension
+2026-04-26 22:18:00,Packing,MAG-L1,EQ-PA-008,Sorter,Jam,high,42.3,8.9,Reset
+2026-04-26 21:34:00,Kitting,MAG-L3,EQ-KI-015,Conveyor,Jam,high,21.9,6.6,Belt Tension
+2026-04-26 19:37:00,Kitting,MAG-L5,EQ-KI-014,Labeler,Jam,medium,8.1,17.4,Reset
+2026-04-26 11:53:00,Picking,MAG-L5,EQ-PI-003,Conveyor,Jam,medium,7.7,11.5,Escalate
+2026-04-25 21:25:00,Inbound,MAG-L1,EQ-IN-023,Labeler,Jam,high,35.6,11.2,Clear Jam
+2026-04-25 15:44:00,Picking,MAG-L5,EQ-PI-002,Conveyor,Motor Heat,critical,70.5,16.1,Clear Jam
+2026-04-25 04:19:00,Kitting,MAG-L2,EQ-KI-021,Conveyor,Motor Heat,critical,7.1,45.5,Clear Jam
+2026-04-25 02:14:00,Inbound,MAG-L2,EQ-IN-019,Conveyor,Jam,critical,60.4,21.0,Clear Jam
+2026-04-24 12:33:00,Packing,MAG-L5,EQ-PA-006,Sorter,Motor Heat,medium,8.4,13.6,Belt Tension
+2026-04-24 09:02:00,Kitting,MAG-L2,EQ-KI-016,Conveyor,Belt Slip,high,44.9,5.7,Sensor Clean
+2026-04-23 18:37:00,Kitting,MAG-L3,EQ-KI-012,Scanner,Scanner Miss,high,31.7,14.4,Reset
+2026-04-23 15:44:00,Kitting,MAG-L1,EQ-KI-020,Conveyor,Motor Heat,high,12.5,16.4,Escalate
+2026-04-23 15:29:00,Picking,MAG-L2,EQ-PI-003,Conveyor,Jam,medium,5.3,21.1,Belt Tension
+2026-04-23 14:54:00,Kitting,MAG-L4,EQ-KI-002,Conveyor,None,medium,0.9,0.0,None
+2026-04-23 09:41:00,Kitting,MAG-L5,EQ-KI-022,Conveyor,Sensor Drift,critical,10.1,28.0,Clear Jam
+2026-04-23 08:42:00,Dispatch,MAG-L4,EQ-DI-007,Sorter,Sensor Drift,medium,5.5,18.9,Belt Tension
+2026-04-23 06:24:00,Inbound,MAG-L4,EQ-IN-014,Scanner,Motor Heat,medium,10.6,1.8,Clear Jam
+2026-04-22 23:52:00,Kitting,MAG-L1,EQ-KI-019,Conveyor,Scanner Miss,critical,68.9,10.7,Belt Tension
+2026-04-22 15:08:00,Packing,MAG-L5,EQ-PA-010,Conveyor,Jam,high,34.5,16.4,Escalate
+2026-04-22 04:33:00,Kitting,MAG-L3,EQ-KI-018,Conveyor,Sensor Drift,medium,3.7,17.5,Belt Tension
+2026-04-22 03:36:00,Inbound,MAG-L1,EQ-IN-005,Conveyor,Scanner Miss,medium,10.6,13.5,Reset
+2026-04-22 00:15:00,Inbound,MAG-L3,EQ-IN-011,Conveyor,Motor Heat,high,42.7,7.0,Reset
+2026-04-21 23:30:00,Packing,MAG-L4,EQ-PA-003,Scanner,Motor Heat,critical,77.7,9.9,Clear Jam
+2026-04-21 22:24:00,Packing,MAG-L2,EQ-PA-014,Conveyor,Motor Heat,medium,9.4,15.8,Reset
+2026-04-21 20:26:00,Packing,MAG-L2,EQ-PA-012,Conveyor,Scanner Miss,medium,9.5,15.0,Clear Jam
+2026-04-21 19:40:00,Dispatch,MAG-L2,EQ-DI-019,Scanner,Sensor Drift,high,11.5,11.4,Belt Tension
+2026-04-21 06:30:00,Packing,MAG-L6,EQ-PA-002,Conveyor,Jam,medium,10.8,5.7,Sensor Clean
+2026-04-21 03:11:00,Picking,MAG-L4,EQ-PI-002,Conveyor,Belt Slip,medium,8.9,16.4,Escalate
+2026-04-21 02:04:00,Dispatch,MAG-L1,EQ-DI-010,Conveyor,Motor Heat,medium,4.7,24.1,Sensor Clean
+2026-04-20 21:21:00,Inbound,MAG-L3,EQ-IN-019,Conveyor,Scanner Miss,medium,4.5,20.3,Sensor Clean
+2026-04-20 09:13:00,Picking,MAG-L2,EQ-PI-005,Conveyor,Jam,high,13.2,8.4,Sensor Clean
+2026-04-20 02:44:00,Picking,MAG-L4,EQ-PI-016,Scanner,None,medium,0.5,0.0,None
+2026-04-20 01:16:00,Packing,MAG-L2,EQ-PA-001,Sorter,Belt Slip,medium,8.9,7.5,Clear Jam
+2026-04-19 13:45:00,Dispatch,MAG-L4,EQ-DI-014,Conveyor,Sensor Drift,medium,10.0,10.4,Clear Jam
+2026-04-19 12:15:00,Kitting,MAG-L1,EQ-KI-012,Scanner,Sensor Drift,medium,5.5,9.5,Belt Tension
+2026-04-19 07:21:00,Dispatch,MAG-L6,EQ-DI-012,Sorter,Jam,medium,7.9,9.4,Clear Jam
+2026-04-19 06:36:00,Inbound,MAG-L1,EQ-IN-023,Sorter,Belt Slip,medium,3.5,10.0,Escalate
+2026-04-19 04:35:00,Dispatch,MAG-L4,EQ-DI-009,Lift Gate,Motor Heat,critical,49.7,21.1,Belt Tension
+2026-04-17 23:42:00,Inbound,MAG-L2,EQ-IN-020,Scanner,Belt Slip,medium,2.1,5.1,Clear Jam
+2026-04-17 10:11:00,Inbound,MAG-L6,EQ-IN-022,Conveyor,Belt Slip,medium,2.7,12.9,Reset
+2026-04-17 09:44:00,Packing,MAG-L5,EQ-PA-009,Sorter,Jam,critical,60.8,6.9,Clear Jam
+2026-04-17 06:39:00,Dispatch,MAG-L3,EQ-DI-022,Labeler,Jam,critical,27.9,4.6,Reset
+2026-04-17 00:41:00,Picking,MAG-L6,EQ-PI-010,Conveyor,Motor Heat,medium,7.6,2.5,Reset
+2026-04-17 00:39:00,Picking,MAG-L6,EQ-PI-001,Conveyor,Jam,medium,5.1,18.6,Sensor Clean
+2026-04-16 07:25:00,Inbound,MAG-L6,EQ-IN-016,Sorter,Jam,medium,11.1,11.3,Escalate
+2026-04-16 06:14:00,Kitting,MAG-L3,EQ-KI-008,Conveyor,Belt Slip,medium,6.1,9.0,Belt Tension
+2026-04-16 01:34:00,Picking,MAG-L1,EQ-PI-014,Sorter,Belt Slip,critical,61.0,15.7,Escalate
+2026-04-16 01:05:00,Packing,MAG-L6,EQ-PA-013,Conveyor,Jam,high,43.6,5.0,Clear Jam
+2026-04-16 00:40:00,Dispatch,MAG-L5,EQ-DI-017,Conveyor,Motor Heat,critical,49.3,10.1,Sensor Clean
+2026-04-15 15:18:00,Picking,MAG-L2,EQ-PI-010,Conveyor,Jam,critical,75.6,17.1,Sensor Clean
+2026-04-15 10:29:00,Packing,MAG-L3,EQ-PA-019,Labeler,Jam,medium,5.9,19.8,Escalate
+2026-04-15 09:57:00,Packing,MAG-L2,EQ-PA-004,Scanner,Scanner Miss,medium,4.1,14.1,Clear Jam
+2026-04-15 09:05:00,Picking,MAG-L3,EQ-PI-022,Sorter,Sensor Drift,medium,9.9,19.0,Clear Jam
+2026-04-14 21:44:00,Packing,MAG-L2,EQ-PA-007,Scanner,Scanner Miss,critical,83.9,5.3,Escalate
+2026-04-14 20:01:00,Kitting,MAG-L1,EQ-KI-006,Scanner,Motor Heat,medium,7.5,1.5,Belt Tension
+2026-04-14 07:35:00,Packing,MAG-L2,EQ-PA-007,Conveyor,Sensor Drift,medium,10.2,7.1,Escalate
+2026-04-14 03:54:00,Packing,MAG-L6,EQ-PA-001,Sorter,Jam,critical,79.7,22.4,Clear Jam
+2026-04-14 02:14:00,Dispatch,MAG-L3,EQ-DI-016,Scanner,Belt Slip,medium,9.8,6.5,Reset
+2026-04-14 00:26:00,Picking,MAG-L4,EQ-PI-010,Conveyor,Jam,critical,35.6,14.6,Belt Tension
+2026-04-13 16:51:00,Dispatch,MAG-L4,EQ-DI-017,Labeler,Jam,critical,8.7,32.1,Reset
+2026-04-13 10:30:00,Inbound,MAG-L2,EQ-IN-003,Lift Gate,Scanner Miss,critical,11.1,27.8,Reset
+2026-04-12 23:56:00,Inbound,MAG-L4,EQ-IN-003,Conveyor,Belt Slip,medium,8.0,20.1,Sensor Clean
+2026-04-12 23:50:00,Kitting,MAG-L5,EQ-KI-011,Sorter,Motor Heat,critical,54.5,9.8,Escalate
+2026-04-12 21:25:00,Kitting,MAG-L4,EQ-KI-007,Sorter,Belt Slip,medium,2.6,7.3,Belt Tension
+2026-04-12 10:06:00,Dispatch,MAG-L2,EQ-DI-001,Sorter,Jam,medium,8.6,12.9,Reset
+2026-04-11 19:56:00,Kitting,MAG-L2,EQ-KI-013,Conveyor,Belt Slip,medium,3.1,23.7,Escalate
+2026-04-11 13:06:00,Packing,MAG-L6,EQ-PA-016,Conveyor,Scanner Miss,high,21.1,10.9,Sensor Clean
+2026-04-11 13:04:00,Inbound,MAG-L6,EQ-IN-010,Lift Gate,Jam,medium,9.1,4.9,Sensor Clean
+2026-04-11 07:36:00,Picking,MAG-L1,EQ-PI-023,Conveyor,Jam,medium,7.8,2.1,Escalate
+2026-04-11 05:42:00,Packing,MAG-L1,EQ-PA-003,Labeler,Jam,high,13.5,6.3,Belt Tension
+2026-04-10 21:32:00,Unknown,MAG-L6,EQ-KI-013,Labeler,Motor Heat,medium,5.5,16.6,Clear Jam
+2026-04-10 20:14:00,Inbound,MAG-L1,EQ-IN-019,Conveyor,Jam,high,43.7,5.4,Belt Tension
+2026-04-10 19:51:00,Kitting,MAG-L1,EQ-KI-009,Conveyor,Jam,critical,76.4,5.3,Sensor Clean
+2026-04-10 18:55:00,Picking,MAG-L3,EQ-PI-006,Scanner,Sensor Drift,high,33.1,16.9,Belt Tension
+2026-04-10 13:35:00,Packing,MAG-L2,EQ-PA-011,Conveyor,Sensor Drift,medium,5.2,18.3,Reset
+2026-04-10 11:30:00,Picking,MAG-L1,EQ-PI-017,Lift Gate,Jam,medium,10.9,7.1,Sensor Clean
+2026-04-10 06:10:00,Kitting,MAG-L4,EQ-KI-013,Labeler,Jam,medium,3.4,15.8,Belt Tension
+2026-04-09 19:48:00,Kitting,MAG-L2,EQ-KI-016,Scanner,Belt Slip,high,43.6,6.7,Belt Tension
+2026-04-08 21:56:00,Kitting,MAG-L4,EQ-KI-009,Conveyor,Scanner Miss,critical,63.3,7.3,Clear Jam
+2026-04-08 07:32:00,Kitting,MAG-L4,EQ-KI-002,Conveyor,Motor Heat,critical,76.2,32.1,Sensor Clean
+2026-04-08 02:56:00,Kitting,MAG-L3,EQ-KI-009,Scanner,Jam,medium,4.9,17.0,Belt Tension
+2026-04-07 22:58:00,Inbound,MAG-L2,EQ-IN-005,Lift Gate,Sensor Drift,high,11.1,18.7,Clear Jam
+2026-04-07 18:04:00,Inbound,MAG-L6,EQ-IN-007,Conveyor,Jam,medium,2.4,18.1,Sensor Clean
+2026-04-07 16:21:00,Dispatch,MAG-L6,EQ-DI-011,Scanner,Belt Slip,high,30.5,3.4,Clear Jam
+2026-04-07 15:55:00,Inbound,MAG-L1,EQ-IN-001,Conveyor,Jam,high,35.6,6.9,Clear Jam
+2026-04-07 12:55:00,Picking,MAG-L2,EQ-PI-007,Conveyor,Belt Slip,critical,32.2,9.2,Belt Tension
+2026-04-07 12:50:00,Inbound,MAG-L5,EQ-IN-003,Scanner,Jam,medium,6.4,9.9,Clear Jam

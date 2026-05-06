@@ -3,9 +3,9 @@ requires = ["setuptools>=68", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "marketplace-analytics-dashboard"
+name = "industry-maintenance-dashboard"
 version = "0.1.0"
-description = "Production-style marketplace analytics platform with simulation, ETL, behavior analysis, and Streamlit dashboard."
+description = "Industry 4.0 maintenance monitoring and warehouse workflow optimization dashboard."
 readme = "README.md"
 requires-python = ">=3.11"
 dependencies = [
@@ -23,10 +23,11 @@ dev = [
 ]
 
 [project.scripts]
-marketplace-etl = "marketplace_analytics.main:main"
+maintenance-etl = "etl_pipeline:main"
 
 [tool.setuptools]
 package-dir = {"" = "src"}
+py-modules = ["analysis", "dashboard", "data_generation", "etl_pipeline", "utils", "warehouse_simulator"]
 
 [tool.setuptools.packages.find]
 where = ["src"]

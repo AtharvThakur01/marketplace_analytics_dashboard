@@ -1,46 +1,58 @@
 import pandas as pd
 
-from analysis import build_channel_metrics, build_daily_metrics, build_funnel_metrics
+from analysis import build_daily_metrics, build_equipment_metrics, build_workflow_metrics
 
 
-def test_daily_metrics_has_conversion_rate() -> None:
+def test_daily_metrics_has_alert_rate() -> None:
     df = pd.DataFrame(
         {
             "event_id": ["1", "2"],
-            "event_date": pd.to_datetime(["2026-01-01", "2026-01-01"]),
-            "user_id": [1, 2],
-            "session_id": ["s1", "s2"],
-            "channel": ["Organic", "Email"],
-            "event_type": ["purchase", "view"],
-            "is_purchase": [1, 0],
-            "refund_amount": [0.0, 0.0],
-            "net_revenue": [100.0, 0.0],
+            "event_date": pd.to_datetime(["2026-01-01", "2026-01-01"]).date,
+            "packages_processed": [100, 50],
+            "downtime_min": [0.0, 10.0],
+            "is_alert": [0, 1],
+            "is_critical": [0, 1],
+            "response_time_min": [0.0, 12.0],
+            "cycle_time_sec": [8.0, 10.0],
+            "availability_pct": [100.0, 83.3],
         }
     )
     result = build_daily_metrics(df)
-    assert round(result.loc[0, "conversion_rate"], 4) == 0.5
+    assert round(result.loc[0, "alert_rate"], 4) == 0.5
 
 
-def test_funnel_metrics_stage_order_is_correct() -> None:
+def test_equipment_metrics_sorts_highest_risk_first() -> None:
     df = pd.DataFrame(
         {
-            "user_id": [1, 1, 1, 1],
-            "event_type": ["view", "add_to_cart", "checkout", "purchase"],
+            "area": ["Packing", "Inbound"],
+            "equipment_id": ["EQ-PA-001", "EQ-IN-001"],
+            "equipment_type": ["Conveyor", "Scanner"],
+            "event_id": ["1", "2"],
+            "packages_processed": [50, 200],
+            "downtime_min": [40.0, 0.0],
+            "is_alert": [1, 0],
+            "is_critical": [1, 0],
+            "response_time_min": [18.0, 0.0],
+            "sensor_temperature_c": [70.0, 38.0],
+            "vibration_mm_s": [5.1, 2.1],
+            "availability_pct": [33.3, 100.0],
         }
     )
-    result = build_funnel_metrics(df)
-    assert result["stage"].astype(str).tolist() == ["view", "add_to_cart", "checkout", "purchase"]
+    result = build_equipment_metrics(df)
+    assert result.iloc[0]["equipment_id"] == "EQ-PA-001"
 
 
-def test_channel_metrics_sorts_by_revenue() -> None:
+def test_workflow_metrics_identifies_bottleneck_order() -> None:
     df = pd.DataFrame(
         {
-            "channel": ["Organic", "Email"],
-            "user_id": [1, 2],
-            "session_id": ["s1", "s2"],
-            "is_purchase": [1, 1],
-            "net_revenue": [200.0, 50.0],
+            "workflow_step": ["Pack", "Ship"],
+            "event_id": ["1", "2"],
+            "packages_processed": [80, 120],
+            "downtime_min": [25.0, 2.0],
+            "cycle_time_sec": [14.0, 7.0],
+            "backlog_packages": [500, 80],
+            "is_alert": [1, 0],
         }
     )
-    result = build_channel_metrics(df)
-    assert result.iloc[0]["channel"] == "Organic"
+    result = build_workflow_metrics(df)
+    assert result.iloc[0]["workflow_step"] == "Pack"

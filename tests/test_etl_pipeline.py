@@ -1,29 +1,35 @@
 import pandas as pd
 
-from etl_pipeline import clean_marketplace_data
+from etl_pipeline import clean_operational_data
 
 
-def test_clean_marketplace_data_fills_and_clips_values() -> None:
+def test_clean_operational_data_fills_and_clips_values() -> None:
     raw = pd.DataFrame(
         {
             "event_id": ["1"],
-            "event_date": ["2026-01-01"],
-            "user_id": [1001],
-            "seller_id": [201],
-            "product_id": [10001],
-            "session_id": ["s1"],
-            "channel": [None],
-            "device_type": ["mobile"],
-            "category": ["Electronics"],
-            "event_type": ["purchase"],
-            "unit_price": [-10.0],
-            "quantity": [1],
-            "revenue": [50.0],
-            "is_refund": [1],
+            "event_ts": ["2026-01-01 08:00:00"],
+            "area": [None],
+            "line_id": ["MAG-L1"],
+            "equipment_id": ["EQ-PA-001"],
+            "equipment_type": ["Conveyor"],
+            "workflow_step": ["Pack"],
+            "status": ["stopped"],
+            "fault_code": ["Jam"],
+            "maintenance_action": ["Clear Jam"],
+            "packages_processed": [-25],
+            "cycle_time_sec": [10.0],
+            "downtime_min": [30.0],
+            "response_time_min": [15.0],
+            "sensor_temperature_c": [48.0],
+            "vibration_mm_s": [4.5],
+            "energy_kwh": [1.2],
+            "backlog_packages": [300],
+            "alert_level": ["critical"],
+            "is_alert": [1],
         }
     )
-    result = clean_marketplace_data(raw)
-    assert result.loc[0, "channel"] == "Unknown"
-    assert result.loc[0, "unit_price"] == 0
-    assert result.loc[0, "is_purchase"] == 1
-    assert result.loc[0, "net_revenue"] == 25.0
+    result = clean_operational_data(raw)
+    assert result.loc[0, "area"] == "Unknown"
+    assert result.loc[0, "packages_processed"] == 0
+    assert result.loc[0, "is_critical"] == 1
+    assert result.loc[0, "availability_pct"] == 50.0
